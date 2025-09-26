@@ -1,0 +1,392 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #fdfdfd;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+header {
+  background-color: #111;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo {
+  width: 120px;
+ 
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.menu li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.menu li a:hover {
+  color: #f39c12;
+}
+
+.banner img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+
+.presentacion {
+  text-align: center;
+  padding: 50px 20px;
+  background: #fafafa;
+}
+
+.presentacion h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.presentacion p {
+  max-width: 800px;
+  margin: 0 auto 20px;
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #f39c12;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #d35400;
+}
+
+.video {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+
+.equipo {
+  padding: 50px 20px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.equipo h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+}
+
+.equipo-img {
+  width: 900px;   
+  height: auto; 
+  border-radius: 15px; 
+  transition: transform 0.3s ease;
+}
+
+.equipo-img:hover {
+  transform: scale(2.2); 
+}
+
+.carrusel {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.slide {
+  background: #f5f5f5;
+  border-radius: 15px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.slide:hover {
+  transform: translateY(-10px);
+}
+
+.slide img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+
+.eventos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 60px 20px;
+  background-color: #fafafa;
+}
+
+.eventos figure img {
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.eventos-info {
+  max-width: 500px;
+}
+
+.eventos-info h2 {
+  font-size: 2em;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.eventos-info p {
+  font-size: 18px;
+  color: #555;
+}
+
+
+footer {
+  background-color: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+footer p {
+  margin-bottom: 10px;
+}
+
+.redes a {
+  color: #f39c12;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.redes a:hover {
+  color: #fff;
+}
+
+.perfil-chef {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.presentacion-chef {
+  text-align: center;
+}
+
+.presentacion-chef h1 {
+  font-size: 2.2em;
+  margin-bottom: 15px;
+  color: #e63946;
+}
+
+.presentacion-chef .foto-chef {
+  width: 250px;
+  height: auto;
+  border-radius: 50%;
+  margin: 20px 0;
+  border: 4px solid #f4a261;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.presentacion-chef p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.especialidades {
+  margin-top: 30px;
+}
+
+.especialidades h2 {
+  font-size: 1.8em;
+  color: #2a9d8f;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.especialidades ul {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.especialidades ul li {
+  background: #f1f1f1;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1.05em;
+}
+
+.mensaje {
+  margin-top: 40px;
+  text-align: center;
+  font-style: italic;
+}
+
+.mensaje blockquote {
+  font-size: 1.3em;
+  color: #555;
+  border-left: 4px solid #e76f51;
+  padding-left: 15px;
+  display: inline-block;
+}
+
+.perfil-mesero {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.presentacion-mesero {
+  text-align: center;
+}
+
+.presentacion-mesero h1 {
+  font-size: 2.2em;
+  margin-bottom: 15px;
+  color: #264653;
+}
+
+.presentacion-mesero .foto-mesero {
+  width: 220px;
+  height: auto;
+  border-radius: 20px;
+  margin: 20px 0;
+  border: 4px solid #2a9d8f;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.presentacion-mesero p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.valores {
+  margin-top: 30px;
+}
+
+.valores h2 {
+  font-size: 1.8em;
+  color: #e76f51;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.valores ul {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.valores ul li {
+  background: #f1f1f1;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1.05em;
+}
+
+.perfil-barista {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.presentacion-barista {
+  text-align: center;
+}
+
+.presentacion-barista h1 {
+  font-size: 2.2em;
+  margin-bottom: 15px;
+  color: #8d2f92;
+}
+
+.presentacion-barista .foto-barista {
+  width: 220px;
+  height: auto;
+  border-radius: 50%;
+  margin: 20px 0;
+  border: 4px solid #8d2f92;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.presentacion-barista p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.especialidades-barista {
+  margin-top: 30px;
+}
+
+.especialidades-barista h2 {
+  font-size: 1.8em;
+  color: #2a9d8f;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.especialidades-barista ul {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.especialidades-barista ul li {
+  background: #f1f1f1;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1.05em;
+}
